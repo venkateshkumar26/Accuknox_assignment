@@ -20,7 +20,7 @@
 
 ### 2.1 – Self-Assessment
 
-I would rate myself as A which i can code independently in LLM, AI, ML. As i have strong fundamental knowledge of AIML and programming, I can code independently. At the same time, It would be nice to get ideas and opinions from seniors before implementing anything since i am a fresher.
+I would rate myself as A which i can code independently in LLM, AI, ML. As i have strong fundamental knowledge of AIML and programming, I can code independently. At the same time, It would be good and effective to get ideas and opinions from seniors before implementing anything since i am a fresher.
 
 ### 2.2 – Key Architectural Components to Create a Chatbot
 
@@ -45,6 +45,6 @@ For a problem which requires embedding storage and similarity search, we can use
 
 ### 3.2 – Why the Project Was Challenging
 
-This is one of the projects i have built to gain some hands on knowledge of LLM and vector database connections and builting chatbot. Knowing AI concepts theoretically and implementing it practically was felt little complex for me because since i am a fresher using prompt chaining, processing document data and converting into embeddings was new to me. But after completing it with the help of AI (only to guide me not to copy paste) to guide throughout the project, It gave the idea of complete architecture and how the personal chatbot is build professionally.
+Knowing AI concepts theoretically and implementing it practically was felt little complex for me because since i am a fresher using prompt chaining, processing document data and converting into embeddings was new to me. But after completing it with the help of AI (only to guide me not to copy paste) to guide throughout the project, It gave the idea of complete architecture and how the personal chatbot is build professionally.
 
-Also I had to split the content from one doc to another so that the content will be mixed, for that i created id for each one and used that for its namespace. I can add local cache to get response faster and history to improve engagement.
+Also I had to split the content from one doc to another so that the content will not be mixed, for that i created id for each one and used that for its namespace. I can add local cache to get response faster and history to improve engagement.
